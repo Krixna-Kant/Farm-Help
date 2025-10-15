@@ -1,6 +1,6 @@
-# FarmR.ai
+# Farm-Help
 
-FarmR.ai is a full-stack application designed to manage farm-related activities and a friendly app for farmers. "Plant once, harvest always: Farm smarter, using our AI that sees, speaks, and understands and that grows with your farm."
+Farm-Help is a full-stack application designed to manage farm-related activities and a friendly app for farmers. "Plant once, harvest always: Farm smarter, using our AI that sees, speaks, and understands and that grows with your farm."
 This project includes a backend built with Node.js and Express, and a frontend built with React Native using Expo.
 
 ---
@@ -19,7 +19,7 @@ This project includes a backend built with Node.js and Express, and a frontend b
 
 ## Project Structure
 ```
-FarmX/
+Farm-Help/
 ├── backend/                # Backend code
 │   ├── routes/             # API routes
 │   ├── server.js           # Main server file
@@ -37,7 +37,7 @@ FarmX/
 ## Features
 
 ### Backend
-- User authentication (login and signup) using MongoDB.
+- User authentication (login and signup) using MongoDB Atlas.
 - RESTful API endpoints for authentication.
 - MongoDB integration for data storage.
 
@@ -58,7 +58,7 @@ FarmX/
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/munishpatel/FarmX.git
+   git clone https://github.com/Krixna-Kant/Farm-Help
    cd FarmX
    ```
 2. Install backend dependencies:
@@ -99,7 +99,7 @@ FarmX/
 ### Backend
 - Node.js
 - Express.js
-- MongoDB
+- MongoDB Atlas
 
 ### Frontend
 - React.js

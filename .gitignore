@@ -4,3 +4,6 @@ frontend/.expo
 frontend/expo-env.d.ts
 .DS_Store
 backend/myenv
+*.env
+node_modules
+.github
